@@ -1,2 +1,5 @@
 # ML-Logistic-Regression-model-for-heart-disease-detection-
 Usign clinical data from KAggle, implement a logistic regression model to analyze the data in order to predict hear diseases 
+Model Conclusion
+
+The logistic regression model developed for heart disease prediction achieved an accuracy of 84% when using the original dataset. After removing duplicate records, the overall accuracy slightly decreased to 81%, indicating a more realistic evaluation of the model’s performance. However, the recall for the positive class increased from 94% to 98%, demonstrating an improved ability to correctly identify patients with heart disease and reduce false negatives, which is critical in clinical contexts. This improvement in sensitivity comes at the cost of a decrease in precision (from 79% to 73%), meaning that the model produces more false positives. Overall, these results highlight that data cleaning not only impacts overall performance metrics but also influences the behavior of the model, leading to a more reliable and context-appropriate evaluation.
